@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   DRAFT - the developer must review before publishing (not legal advice).
-  Same basis as docs/privacy-policy.md (v1, 2026-10-29). This file holds the full policy text; edit it here.
+  Same basis as docs/privacy-policy.md (v2, 2026-12-25: usage statistics, Android backup). This file holds the full policy text; edit it here.
   Host at: https://chungtruong.github.io/bus-jam/privacy.html  (file bus-jam/privacy.html in the GitHub Pages repo)
 -->
 <html lang="en">
@@ -36,7 +36,7 @@
 <p class="meta">
 <strong>Developer:</strong> C.T Studio ("we", "us"), an independent developer based in Vietnam<br>
 <strong>App:</strong> Stop &amp; Go: Bus Sort Puzzle (Android package <code>com.ctstudio.stopgobus</code>) ("the App")<br>
-<strong>Effective date:</strong> 2026-10-29<br>
+<strong>Effective date:</strong> 2026-12-25<br>
 <strong>Contact:</strong> <a href="mailto:derekcheung1983@gmail.com">derekcheung1983@gmail.com</a>
 </p>
 <p>This policy explains what information the App handles, why, who it is shared with, and the choices you have.</p>
@@ -44,21 +44,22 @@
 <h2>1. Summary</h2>
 <ul>
 <li>The App has <strong>no user accounts</strong>. We never ask for your name, email address, phone number, contacts, photos, files or precise location.</li>
-<li>Your game progress is <strong>stored only on your device</strong>. We do not run any servers and do not receive your gameplay data.</li>
+<li>Your game progress is <strong>stored only on your device</strong>. If Android backup is on, Android also keeps a copy in your own Google account. We do not run any servers.</li>
+<li>The App sends <strong>usage statistics</strong> (for example which level was started or won) to <strong>Google Analytics for Firebase</strong>, so we can see which levels are too hard and improve the game. They do not contain your name, email address or Advertising ID (see section 4a).</li>
 <li>The App shows ads provided by <strong>Google AdMob</strong>. Google's advertising software automatically collects some device data (see section 4).</li>
 <li>For users in the European Economic Area (EEA), the United Kingdom and Switzerland (and where otherwise required by law), the App asks for <strong>consent</strong> through Google's User Messaging Platform before ads are requested. You can change your choice at any time in <strong>Settings → Privacy options</strong>.</li>
 <li>In-app purchases are processed by <strong>Google Play</strong>. We never see your payment details.</li>
-<li>We do <strong>not</strong> use any analytics or crash-reporting tools of our own.</li>
+<li>We do <strong>not</strong> use any crash-reporting tools of our own.</li>
 <li>The optional <strong>Daily reminder</strong> is a notification created <strong>on your device</strong>. We do not use push servers.</li>
 </ul>
 
 <h2>2. Information stored only on your device</h2>
 <p>The App saves the following data <strong>locally on your device</strong> so you can continue playing: level progress, stars and best results, the current puzzle, Daily Puzzle streak and which recent Daily Puzzles you completed, booster counters (hint, extra slot, taxi), ad frequency counters (for example how many ads were shown today, used only to limit ads), total play time and whether the rating prompt has already been shown (used only to decide when to show it), settings (sound, music, vibration, language, Daily reminder on/off), and whether you own "Remove Ads". Google's consent tool also stores your privacy choices on your device.</p>
-<p>This data is <strong>not sent to us</strong>. It is deleted when you uninstall the App or clear its data in Android settings. The App does not back it up to the cloud.</p>
+<p>The save file is <strong>not sent to us</strong>. It is deleted from your device when you uninstall the App or clear its data in Android settings. If <strong>Android backup</strong> is turned on on your device, Android stores a copy in your own Google account and restores it when you reinstall the App or change phones. We cannot access that copy. You can turn backup off or delete it in Android settings (usually <strong>Settings → Google → Backup</strong>).</p>
 <p><strong>Daily reminder (optional).</strong> If you turn it on, the App schedules a local notification on days you have not yet played the Daily Puzzle. The reminder is scheduled and shown entirely on your device using Android's background-task system (WorkManager); no data is sent to us or to a notification server. On Android 13 and later, Android asks for your permission to show notifications. You can turn the reminder off at any time in <strong>Settings → Daily reminder</strong> or in Android's notification settings.</p>
 
 <h2>3. Information we receive directly</h2>
-<p>We do not collect personal information through the App. If you email us, we receive your email address and your message. We use them only to reply to you and delete them when they are no longer needed.</p>
+<p>We do not ask you for personal information in the App. The usage statistics in section 4a reach us only as reports in Google Analytics. If you email us, we receive your email address and your message. We use them only to reply to you and delete them when they are no longer needed.</p>
 <p>Google Play may give us <strong>aggregated statistics</strong> about the App (such as number of installs, ratings, and crash and performance reports from users who have agreed to share diagnostics with Google). This information is provided by Google under its own policies and does not identify you to us.</p>
 <p><strong>Ratings and reviews.</strong> The App may occasionally show Google Play's rating card (Google Play In-App Review). The rating card is displayed by the Google Play Store app, not by us. If you choose to leave a rating or review, it is sent to Google Play and published on the Play Store like any other review, under Google's policies. The App does not receive your rating or review text and cannot tell whether you left one. You can edit or delete your review in the Google Play Store.</p>
 
@@ -86,6 +87,17 @@
 <li>Manage your Google ad settings: <a href="https://myadcenter.google.com">myadcenter.google.com</a></li>
 </ul>
 
+<h2>4a. Usage statistics — Google Analytics for Firebase</h2>
+<p>The App uses <strong>Google Analytics for Firebase</strong>, provided by Google LLC (or Google Ireland Limited for users in the EEA, UK and Switzerland), to understand how the game is played. It collects:</p>
+<ul>
+<li><strong>Game events</strong>: levels started, won, left or stuck, bus rides started, finished or skipped, time spent, boosters used, menu pages opened, and whether an ad was shown or failed;</li>
+<li><strong>Purchase events</strong>: whether "Remove Ads" was opened, bought or failed, with the product and price;</li>
+<li>a random <strong>app instance ID</strong> created for this installation, first open and session times;</li>
+<li><strong>basic device information</strong>: device model, Android version, App version, language, and approximate location (country, region, city) derived from your IP address.</li>
+</ul>
+<p>We have <strong>turned off</strong> the collection of the Advertising ID by this tool and do not use its data for personalized advertising. The data is encrypted in transit and kept by Google Analytics for up to 14 months.</p>
+<p><strong>Your choice:</strong> where the App asks for consent (section 5), usage statistics are sent <strong>only if you accept</strong>. If you refuse, or withdraw consent in <strong>Settings → Privacy options</strong>, the App stops sending them. More information: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
 <h2>5. Consent and your privacy choices</h2>
 <ul>
 <li><strong>EEA, UK and Switzerland:</strong> before any ad is requested, the App shows Google's consent message (User Messaging Platform, a consent tool certified under the IAB Europe Transparency &amp; Consent Framework). You can consent, refuse, or choose purposes and partners.</li>
@@ -94,17 +106,18 @@
 <li><strong>On your device:</strong> delete or reset your Advertising ID, or opt out of ad personalization in Android settings.</li>
 <li><strong>Remove Ads purchase:</strong> if you buy "Remove Ads", the App no longer shows full-screen ads and does not request rewarded ads for boosters.</li>
 </ul>
-<p><strong>Legal bases (GDPR / UK GDPR):</strong> your <strong>consent</strong> for storing or accessing information on your device and for personalized advertising; where consent is not given, Google may rely on <strong>legitimate interests</strong> for limited purposes such as fraud prevention and serving non-personalized or limited ads, as described in Google's policies. Purchase processing by Google Play is necessary to perform the purchase you request.</p>
+<p><strong>Legal bases (GDPR / UK GDPR):</strong> your <strong>consent</strong> for storing or accessing information on your device, for usage statistics and for personalized advertising; where consent is not required by law, our <strong>legitimate interest</strong> in improving the game for usage statistics; where consent is not given, Google may rely on <strong>legitimate interests</strong> for limited purposes such as fraud prevention and serving non-personalized or limited ads, as described in Google's policies. Purchase processing by Google Play is necessary to perform the purchase you request.</p>
 
 <h2>6. In-app purchases — Google Play Billing</h2>
-<p>Purchases (for example "Remove Ads") are handled entirely by <strong>Google Play</strong>. Google processes your payment information under the Google Privacy Policy and the Google Play Terms of Service. The App only receives a confirmation of the purchase from Google Play (product, purchase status and a purchase token) to unlock the feature and to restore it on a new installation. This confirmation is used on your device only; we do not receive or store your card or payment details, and we do not send purchase information to any server of ours.</p>
+<p>Purchases (for example "Remove Ads") are handled entirely by <strong>Google Play</strong>. Google processes your payment information under the Google Privacy Policy and the Google Play Terms of Service. The App only receives a confirmation of the purchase from Google Play (product, purchase status and a purchase token) to unlock the feature and to restore it on a new installation. We do not receive or store your card or payment details, and we do not send purchase information to any server of ours. The fact that a purchase was made is part of the usage statistics in section 4a.</p>
 
 <h2>7. Android permissions</h2>
 <div class="tablewrap"><table>
 <tr><th>Permission</th><th>Why</th></tr>
-<tr><td>Internet (<code>INTERNET</code>), network state (<code>ACCESS_NETWORK_STATE</code>)</td><td>Load ads, show the consent message, and connect to Google Play for purchases</td></tr>
+<tr><td>Internet (<code>INTERNET</code>), network state (<code>ACCESS_NETWORK_STATE</code>)</td><td>Load ads, send usage statistics, show the consent message, and connect to Google Play for purchases</td></tr>
 <tr><td>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>Used by the ads SDK as described in section 4</td></tr>
 <tr><td>Google Play Billing (<code>com.android.vending.BILLING</code>)</td><td>In-app purchases</td></tr>
+<tr><td>Install referrer (<code>BIND_GET_INSTALL_REFERRER_SERVICE</code>), Android ad services (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_AD_ID</code>)</td><td>Declared by Google's ads and analytics software. Used to know which store link or ad led to the installation. No permission prompt is shown</td></tr>
 <tr><td>Vibration (<code>VIBRATE</code>)</td><td>Optional haptic feedback (can be turned off in Settings)</td></tr>
 <tr><td>Basic phone state (<code>READ_BASIC_PHONE_STATE</code>)</td><td>Declared by the Google Mobile Ads SDK. A non-dangerous permission that lets the SDK read basic information such as the mobile network type. It does <strong>not</strong> give access to your phone number, calls, messages or contacts, and no permission prompt is shown</td></tr>
 <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Show the optional Daily reminder (section 2). On Android 13 and later you are asked first; you can refuse or turn it off later</td></tr>
@@ -123,9 +136,10 @@
 <ul>
 <li><strong>Data on your device:</strong> kept until you uninstall the App or clear its data (Android <strong>Settings → Apps → Stop &amp; Go → Storage → Clear data</strong>).</li>
 <li><strong>Data collected by Google:</strong> retained according to Google's policies. You can delete or reset your Advertising ID in Android settings and manage your data at <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
+<li><strong>Usage statistics:</strong> kept by Google Analytics for up to 14 months. Clearing the App's data or uninstalling it ends the link to your installation (the app instance ID is deleted).</li>
 <li><strong>Emails to us:</strong> deleted when no longer needed to answer you, or earlier on request.</li>
 </ul>
-<p>Because we do not hold any account or gameplay data on servers, there is no server-side data for us to delete. If you need help with data held by Google, contact us and we will point you to the right tools.</p>
+<p>We do not run servers and the usage statistics contain nothing that tells us who you are. If you need help with data held by Google, contact us and we will point you to the right tools.</p>
 
 <h2>11. Your rights</h2>
 <p>Depending on where you live (for example under the GDPR, UK GDPR, or US state privacy laws), you may have the right to access, correct or delete your personal data, to object to or restrict processing, to data portability, to withdraw consent, to opt out of targeted advertising, and to lodge a complaint with your local data protection authority. Use <strong>Settings → Privacy options</strong> in the App for ad consent. For any other request, email <a href="mailto:derekcheung1983@gmail.com">derekcheung1983@gmail.com</a>; we will respond within 30 days. We will not discriminate against you for exercising your rights.</p>
@@ -151,7 +165,7 @@
 <p class="meta">
 <strong>Nhà phát triển:</strong> C.T Studio ("chúng tôi"), nhà phát triển độc lập tại Việt Nam<br>
 <strong>Ứng dụng:</strong> Stop &amp; Go: Bus Sort Puzzle (gói Android <code>com.ctstudio.stopgobus</code>) ("Ứng dụng")<br>
-<strong>Ngày hiệu lực:</strong> 2026-10-29<br>
+<strong>Ngày hiệu lực:</strong> 2026-12-25<br>
 <strong>Liên hệ:</strong> <a href="mailto:derekcheung1983@gmail.com">derekcheung1983@gmail.com</a>
 </p>
 <p>Chính sách này giải thích Ứng dụng xử lý thông tin gì, vì sao, chia sẻ với ai và bạn có những lựa chọn nào. Nếu bản tiếng Việt và bản tiếng Anh khác nhau, bản tiếng Anh được ưu tiên.</p>
@@ -159,21 +173,22 @@
 <h2>1. Tóm tắt</h2>
 <ul>
 <li>Ứng dụng <strong>không có tài khoản</strong>. Chúng tôi không bao giờ hỏi tên, email, số điện thoại, danh bạ, ảnh, tệp hay vị trí chính xác của bạn.</li>
-<li>Tiến độ chơi <strong>chỉ lưu trên thiết bị của bạn</strong>. Chúng tôi không vận hành máy chủ nào và không nhận dữ liệu chơi của bạn.</li>
+<li>Tiến độ chơi <strong>chỉ lưu trên thiết bị của bạn</strong>. Nếu tính năng sao lưu của Android đang bật, Android cũng giữ một bản sao trong tài khoản Google của chính bạn. Chúng tôi không vận hành máy chủ nào.</li>
+<li>Ứng dụng gửi <strong>số liệu sử dụng</strong> (ví dụ màn nào được bắt đầu hoặc thắng) tới <strong>Google Analytics for Firebase</strong> để chúng tôi biết màn nào quá khó và cải thiện trò chơi. Số liệu không chứa tên, email hay Mã quảng cáo của bạn (xem mục 4a).</li>
 <li>Ứng dụng hiển thị quảng cáo của <strong>Google AdMob</strong>. Phần mềm quảng cáo của Google tự động thu thập một số dữ liệu thiết bị (xem mục 4).</li>
 <li>Với người dùng ở Khu vực Kinh tế châu Âu (EEA), Vương quốc Anh và Thụy Sĩ (và nơi luật yêu cầu), Ứng dụng xin <strong>sự đồng ý</strong> qua công cụ User Messaging Platform của Google trước khi yêu cầu quảng cáo. Bạn có thể đổi lựa chọn bất cứ lúc nào trong <strong>Cài đặt → Tùy chọn quyền riêng tư</strong>.</li>
 <li>Mua trong ứng dụng do <strong>Google Play</strong> xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn.</li>
-<li>Chúng tôi <strong>không</strong> dùng công cụ phân tích (analytics) hay báo lỗi (crash reporting) riêng nào.</li>
+<li>Chúng tôi <strong>không</strong> dùng công cụ báo lỗi (crash reporting) riêng nào.</li>
 <li><strong>Nhắc Daily</strong> (tùy chọn) là thông báo được tạo <strong>ngay trên thiết bị</strong>. Chúng tôi không dùng máy chủ gửi thông báo đẩy (push).</li>
 </ul>
 
 <h2>2. Thông tin chỉ lưu trên thiết bị</h2>
 <p>Ứng dụng lưu <strong>cục bộ trên thiết bị</strong> các dữ liệu sau để bạn chơi tiếp: tiến độ màn chơi, số sao và kết quả tốt nhất, màn đang chơi dở, chuỗi ngày Thử thách mỗi ngày và các ngày Daily gần đây bạn đã hoàn thành, số lượng trợ giúp (gợi ý, ô phụ, taxi), bộ đếm tần suất quảng cáo (ví dụ số quảng cáo đã hiện hôm nay, chỉ dùng để giới hạn quảng cáo), tổng thời gian chơi và việc đã hiện lời mời đánh giá hay chưa (chỉ dùng để quyết định khi nào hiện), cài đặt (âm thanh, nhạc, rung, ngôn ngữ, bật/tắt nhắc Daily) và việc bạn đã mua "Xóa quảng cáo" hay chưa. Công cụ xin đồng ý của Google cũng lưu lựa chọn quyền riêng tư của bạn trên thiết bị.</p>
-<p>Dữ liệu này <strong>không gửi về cho chúng tôi</strong>. Dữ liệu bị xóa khi bạn gỡ Ứng dụng hoặc xóa dữ liệu ứng dụng trong cài đặt Android. Ứng dụng không sao lưu dữ liệu lên đám mây.</p>
+<p>File lưu <strong>không gửi về cho chúng tôi</strong>. File bị xóa khỏi thiết bị khi bạn gỡ Ứng dụng hoặc xóa dữ liệu ứng dụng trong cài đặt Android. Nếu tính năng <strong>sao lưu của Android</strong> đang bật, Android lưu một bản sao trong tài khoản Google của chính bạn và khôi phục khi bạn cài lại hoặc đổi máy. Chúng tôi không truy cập được bản sao đó. Bạn có thể tắt sao lưu hoặc xóa bản sao trong cài đặt Android (thường ở <strong>Cài đặt → Google → Sao lưu</strong>).</p>
 <p><strong>Nhắc Daily (tùy chọn).</strong> Nếu bạn bật, Ứng dụng đặt thông báo cục bộ vào những ngày bạn chưa chơi Daily. Thông báo được lên lịch và hiển thị hoàn toàn trên thiết bị bằng hệ thống tác vụ nền của Android (WorkManager); không có dữ liệu nào gửi cho chúng tôi hay tới máy chủ thông báo. Từ Android 13, Android sẽ hỏi bạn có cho phép hiện thông báo không. Bạn tắt nhắc bất cứ lúc nào trong <strong>Cài đặt → Nhắc Daily</strong> hoặc trong cài đặt thông báo của Android.</p>
 
 <h2>3. Thông tin chúng tôi nhận trực tiếp</h2>
-<p>Chúng tôi không thu thập thông tin cá nhân qua Ứng dụng. Nếu bạn gửi email cho chúng tôi, chúng tôi nhận địa chỉ email và nội dung thư; chỉ dùng để trả lời bạn và xóa khi không còn cần.</p>
+<p>Chúng tôi không hỏi thông tin cá nhân của bạn trong Ứng dụng. Số liệu sử dụng ở mục 4a chỉ đến với chúng tôi dưới dạng báo cáo trong Google Analytics. Nếu bạn gửi email cho chúng tôi, chúng tôi nhận địa chỉ email và nội dung thư; chỉ dùng để trả lời bạn và xóa khi không còn cần.</p>
 <p>Google Play có thể cung cấp cho chúng tôi <strong>số liệu thống kê tổng hợp</strong> về Ứng dụng (số lượt cài, đánh giá, báo cáo lỗi và hiệu năng từ người dùng đã đồng ý chia sẻ dữ liệu chẩn đoán với Google). Thông tin này do Google cung cấp theo chính sách của Google và không cho chúng tôi biết bạn là ai.</p>
 <p><strong>Đánh giá và nhận xét.</strong> Thỉnh thoảng Ứng dụng có thể hiện thẻ đánh giá của Google Play (Google Play In-App Review). Thẻ đánh giá do ứng dụng Google Play Store hiển thị, không phải do chúng tôi. Nếu bạn chọn chấm sao hoặc viết nhận xét, nội dung đó được gửi tới Google Play và đăng công khai trên Play Store như mọi đánh giá khác, theo chính sách của Google. Ứng dụng không nhận được số sao hay nội dung nhận xét và không biết bạn có đánh giá hay không. Bạn có thể sửa hoặc xóa đánh giá trong Google Play Store.</p>
 
@@ -201,6 +216,17 @@
 <li>Quản lý cài đặt quảng cáo Google: <a href="https://myadcenter.google.com">myadcenter.google.com</a></li>
 </ul>
 
+<h2>4a. Số liệu sử dụng — Google Analytics for Firebase</h2>
+<p>Ứng dụng dùng <strong>Google Analytics for Firebase</strong> do Google LLC cung cấp (Google Ireland Limited đối với người dùng ở EEA, Anh và Thụy Sĩ) để hiểu trò chơi được chơi thế nào. Công cụ này thu thập:</p>
+<ul>
+<li><strong>Sự kiện trong game</strong>: màn được bắt đầu, thắng, bỏ dở hoặc bị kẹt, chuyến xe đã bắt đầu, hoàn thành hoặc bỏ qua, thời gian chơi, trợ giúp đã dùng, trang menu đã mở, quảng cáo hiện được hay lỗi;</li>
+<li><strong>Sự kiện mua hàng</strong>: việc mở, mua thành công hay lỗi khi mua "Xóa quảng cáo", kèm sản phẩm và giá;</li>
+<li>một <strong>mã ngẫu nhiên của bản cài</strong> (app instance ID), lần mở đầu tiên và thời gian các phiên chơi;</li>
+<li><strong>thông tin cơ bản về thiết bị</strong>: đời máy, phiên bản Android, phiên bản Ứng dụng, ngôn ngữ và vị trí gần đúng (quốc gia, vùng, thành phố) suy ra từ địa chỉ IP.</li>
+</ul>
+<p>Chúng tôi đã <strong>tắt</strong> việc công cụ này thu thập Mã quảng cáo và không dùng dữ liệu của nó cho quảng cáo cá nhân hóa. Dữ liệu được mã hóa khi truyền và được Google Analytics giữ tối đa 14 tháng.</p>
+<p><strong>Lựa chọn của bạn:</strong> ở nơi Ứng dụng xin sự đồng ý (mục 5), số liệu sử dụng <strong>chỉ được gửi nếu bạn đồng ý</strong>. Nếu bạn từ chối, hoặc rút lại trong <strong>Cài đặt → Tùy chọn quyền riêng tư</strong>, Ứng dụng ngừng gửi. Tìm hiểu thêm: <a href="https://firebase.google.com/support/privacy?hl=vi">firebase.google.com/support/privacy</a>.</p>
+
 <h2>5. Sự đồng ý và lựa chọn quyền riêng tư</h2>
 <ul>
 <li><strong>EEA, Anh, Thụy Sĩ:</strong> trước khi yêu cầu bất kỳ quảng cáo nào, Ứng dụng hiện thông báo xin đồng ý của Google (User Messaging Platform — công cụ được chứng nhận theo Khung Minh bạch &amp; Đồng ý của IAB Europe). Bạn có thể đồng ý, từ chối hoặc chọn từng mục đích và đối tác.</li>
@@ -209,17 +235,18 @@
 <li><strong>Trên thiết bị:</strong> xóa/đặt lại Mã quảng cáo hoặc tắt cá nhân hóa quảng cáo trong cài đặt Android.</li>
 <li><strong>Mua "Xóa quảng cáo":</strong> sau khi mua, Ứng dụng không còn hiện quảng cáo toàn màn hình và không yêu cầu quảng cáo có thưởng cho trợ giúp.</li>
 </ul>
-<p><strong>Cơ sở pháp lý (GDPR / UK GDPR):</strong> <strong>sự đồng ý</strong> của bạn cho việc lưu/truy cập thông tin trên thiết bị và quảng cáo cá nhân hóa; khi không có đồng ý, Google có thể dựa trên <strong>lợi ích hợp pháp</strong> cho một số mục đích giới hạn như chống gian lận và phân phối quảng cáo không cá nhân hóa/giới hạn, theo chính sách của Google. Việc Google Play xử lý giao dịch là cần thiết để thực hiện giao dịch bạn yêu cầu.</p>
+<p><strong>Cơ sở pháp lý (GDPR / UK GDPR):</strong> <strong>sự đồng ý</strong> của bạn cho việc lưu/truy cập thông tin trên thiết bị, số liệu sử dụng và quảng cáo cá nhân hóa; ở nơi luật không yêu cầu xin đồng ý, <strong>lợi ích hợp pháp</strong> của chúng tôi trong việc cải thiện trò chơi đối với số liệu sử dụng; khi không có đồng ý, Google có thể dựa trên <strong>lợi ích hợp pháp</strong> cho một số mục đích giới hạn như chống gian lận và phân phối quảng cáo không cá nhân hóa/giới hạn, theo chính sách của Google. Việc Google Play xử lý giao dịch là cần thiết để thực hiện giao dịch bạn yêu cầu.</p>
 
 <h2>6. Mua trong ứng dụng — Google Play Billing</h2>
-<p>Giao dịch mua (ví dụ "Xóa quảng cáo") do <strong>Google Play</strong> xử lý hoàn toàn. Google xử lý thông tin thanh toán theo Chính sách quyền riêng tư của Google và Điều khoản dịch vụ Google Play. Ứng dụng chỉ nhận xác nhận giao dịch từ Google Play (sản phẩm, trạng thái mua và mã giao dịch) để mở khóa tính năng và khôi phục khi cài lại. Xác nhận này chỉ dùng trên thiết bị của bạn; chúng tôi không nhận hay lưu thông tin thẻ/thanh toán và không gửi thông tin giao dịch lên máy chủ nào của chúng tôi.</p>
+<p>Giao dịch mua (ví dụ "Xóa quảng cáo") do <strong>Google Play</strong> xử lý hoàn toàn. Google xử lý thông tin thanh toán theo Chính sách quyền riêng tư của Google và Điều khoản dịch vụ Google Play. Ứng dụng chỉ nhận xác nhận giao dịch từ Google Play (sản phẩm, trạng thái mua và mã giao dịch) để mở khóa tính năng và khôi phục khi cài lại. Chúng tôi không nhận hay lưu thông tin thẻ/thanh toán và không gửi thông tin giao dịch lên máy chủ nào của chúng tôi. Việc có giao dịch mua là một phần của số liệu sử dụng ở mục 4a.</p>
 
 <h2>7. Quyền Android</h2>
 <div class="tablewrap"><table>
 <tr><th>Quyền</th><th>Lý do</th></tr>
-<tr><td>Internet (<code>INTERNET</code>), trạng thái mạng (<code>ACCESS_NETWORK_STATE</code>)</td><td>Tải quảng cáo, hiện thông báo xin đồng ý, kết nối Google Play để mua hàng</td></tr>
+<tr><td>Internet (<code>INTERNET</code>), trạng thái mạng (<code>ACCESS_NETWORK_STATE</code>)</td><td>Tải quảng cáo, gửi số liệu sử dụng, hiện thông báo xin đồng ý, kết nối Google Play để mua hàng</td></tr>
 <tr><td>Mã quảng cáo (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>SDK quảng cáo sử dụng như mô tả ở mục 4</td></tr>
 <tr><td>Google Play Billing (<code>com.android.vending.BILLING</code>)</td><td>Mua trong ứng dụng</td></tr>
+<tr><td>Nguồn cài đặt (<code>BIND_GET_INSTALL_REFERRER_SERVICE</code>), dịch vụ quảng cáo của Android (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_AD_ID</code>)</td><td>Do phần mềm quảng cáo và phân tích của Google khai báo. Dùng để biết lượt cài đến từ đường dẫn hay quảng cáo nào. Không hiện hộp thoại xin quyền</td></tr>
 <tr><td>Rung (<code>VIBRATE</code>)</td><td>Phản hồi rung tùy chọn (tắt được trong Cài đặt)</td></tr>
 <tr><td>Trạng thái điện thoại cơ bản (<code>READ_BASIC_PHONE_STATE</code>)</td><td>Do Google Mobile Ads SDK khai báo. Quyền không nguy hiểm, cho SDK đọc thông tin cơ bản như loại mạng di động. Quyền này <strong>không</strong> cho truy cập số điện thoại, cuộc gọi, tin nhắn hay danh bạ, và không hiện hộp thoại xin quyền</td></tr>
 <tr><td>Thông báo (<code>POST_NOTIFICATIONS</code>)</td><td>Hiện nhắc Daily tùy chọn (mục 2). Từ Android 13 bạn được hỏi trước; có thể từ chối hoặc tắt sau</td></tr>
@@ -238,9 +265,10 @@
 <ul>
 <li><strong>Dữ liệu trên thiết bị:</strong> giữ đến khi bạn gỡ Ứng dụng hoặc xóa dữ liệu (Android <strong>Cài đặt → Ứng dụng → Stop &amp; Go → Bộ nhớ → Xóa dữ liệu</strong>).</li>
 <li><strong>Dữ liệu Google thu thập:</strong> lưu theo chính sách của Google. Bạn có thể xóa/đặt lại Mã quảng cáo trong cài đặt Android và quản lý dữ liệu tại <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
+<li><strong>Số liệu sử dụng:</strong> Google Analytics giữ tối đa 14 tháng. Xóa dữ liệu hoặc gỡ Ứng dụng sẽ cắt liên kết với bản cài của bạn (app instance ID bị xóa).</li>
 <li><strong>Email gửi chúng tôi:</strong> xóa khi không còn cần để trả lời, hoặc sớm hơn nếu bạn yêu cầu.</li>
 </ul>
-<p>Vì chúng tôi không giữ tài khoản hay dữ liệu chơi trên máy chủ, không có dữ liệu phía máy chủ nào để xóa. Nếu cần hỗ trợ về dữ liệu do Google nắm giữ, hãy liên hệ, chúng tôi sẽ chỉ bạn công cụ phù hợp.</p>
+<p>Chúng tôi không vận hành máy chủ, và số liệu sử dụng không có gì cho chúng tôi biết bạn là ai. Nếu cần hỗ trợ về dữ liệu do Google nắm giữ, hãy liên hệ, chúng tôi sẽ chỉ bạn công cụ phù hợp.</p>
 
 <h2>11. Quyền của bạn</h2>
 <p>Tùy nơi bạn sống (ví dụ theo GDPR, UK GDPR hoặc luật quyền riêng tư các bang của Mỹ), bạn có thể có quyền truy cập, sửa, xóa dữ liệu cá nhân; phản đối hoặc hạn chế xử lý; chuyển dữ liệu; rút lại sự đồng ý; từ chối quảng cáo nhắm mục tiêu; và khiếu nại với cơ quan bảo vệ dữ liệu tại nơi bạn sống. Với quảng cáo, dùng <strong>Cài đặt → Tùy chọn quyền riêng tư</strong> trong Ứng dụng. Yêu cầu khác, gửi email tới <a href="mailto:derekcheung1983@gmail.com">derekcheung1983@gmail.com</a>; chúng tôi trả lời trong vòng 30 ngày và không phân biệt đối xử khi bạn thực hiện quyền của mình.</p>
