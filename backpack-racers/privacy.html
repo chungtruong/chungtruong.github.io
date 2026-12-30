@@ -119,6 +119,7 @@
 <tr><td>Install referrer (<code>BIND_GET_INSTALL_REFERRER_SERVICE</code>), Android ad services (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_AD_ID</code>)</td><td>Declared by Google's ads and analytics software. Used to know which store link or ad led to the installation. No permission prompt is shown</td></tr>
 <tr><td>Vibration (<code>VIBRATE</code>)</td><td>Optional haptic feedback (can be turned off in Settings)</td></tr>
 <tr><td>Basic phone state (<code>READ_BASIC_PHONE_STATE</code>)</td><td>Declared by the Google Mobile Ads SDK. A non-dangerous permission that lets the SDK read basic information such as the mobile network type. It does <strong>not</strong> give access to your phone number, calls, messages or contacts, and no permission prompt is shown</td></tr>
+<tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Declared by a shared library included in the App. The App currently does <strong>not</strong> show notifications and does not ask for this permission</td></tr>
 <tr><td>Wake lock / background tasks (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Declared by Google's background-task library (WorkManager), which the ads SDK uses to run small tasks such as sending ad-related data. The App does not run any background service for its own features</td></tr>
 </table></div>
 <p>The App does <strong>not</strong> request location, camera, microphone, contacts, phone calls, SMS or storage permissions.</p>
@@ -243,6 +244,7 @@
 <tr><td>Nguồn cài đặt (<code>BIND_GET_INSTALL_REFERRER_SERVICE</code>), dịch vụ quảng cáo của Android (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_AD_ID</code>)</td><td>Do phần mềm quảng cáo và phân tích của Google khai báo. Dùng để biết lượt cài đến từ đường dẫn hay quảng cáo nào. Không hiện hộp thoại xin quyền</td></tr>
 <tr><td>Rung (<code>VIBRATE</code>)</td><td>Phản hồi rung tùy chọn (tắt được trong Cài đặt)</td></tr>
 <tr><td>Trạng thái điện thoại cơ bản (<code>READ_BASIC_PHONE_STATE</code>)</td><td>Do Google Mobile Ads SDK khai báo. Quyền không nguy hiểm, cho SDK đọc thông tin cơ bản như loại mạng di động. Quyền này <strong>không</strong> cho truy cập số điện thoại, cuộc gọi, tin nhắn hay danh bạ, và không hiện hộp thoại xin quyền</td></tr>
+<tr><td>Thông báo (<code>POST_NOTIFICATIONS</code>)</td><td>Do một thư viện dùng chung trong Ứng dụng khai báo. Hiện Ứng dụng <strong>không</strong> hiện thông báo và không xin quyền này</td></tr>
 <tr><td>Giữ thiết bị thức / tác vụ nền (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Do thư viện tác vụ nền của Google (WorkManager) khai báo. SDK quảng cáo dùng nó để chạy các tác vụ nhỏ như gửi dữ liệu liên quan quảng cáo. Ứng dụng không chạy dịch vụ nền nào cho tính năng của mình</td></tr>
 </table></div>
 <p>Ứng dụng <strong>không</strong> xin quyền vị trí, máy ảnh, micro, danh bạ, cuộc gọi, SMS hay bộ nhớ.</p>
